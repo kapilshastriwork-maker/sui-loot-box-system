@@ -7,6 +7,7 @@
 [![Move](https://img.shields.io/badge/Language-Move-purple)](https://move-language.github.io)
 [![React](https://img.shields.io/badge/Frontend-React-61DAFB)](https://react.dev)![alt text](image-1.png)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://kapilshastriwork-maker.github.io/sui-loot-box-system/)
 
 ---
 
@@ -15,6 +16,10 @@
 A fully on-chain loot box system on the Sui blockchain, featuring verifiable randomness, NFT minting, and a beautiful gaming-themed frontend. Players pay SUI to open mystery boxes and receive randomly selected NFT items with varying rarity tiers.
 
 ---
+
+## 🌐 Live Demo
+
+**[https://kapilshastriwork-maker.github.io/sui-loot-box-system/](https://kapilshastriwork-maker.github.io/sui-loot-box-system/)**
 
 ## 🚀 Live Deployment (Testnet)
 
