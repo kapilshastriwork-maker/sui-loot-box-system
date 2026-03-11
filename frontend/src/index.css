@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg-void: #030305;
+  --bg-deep: #080810;
+  --bg-card: #0d0d1a;
+  --bg-elevated: #12122a;
+  --border: rgba(255,255,255,0.06);
+  --border-bright: rgba(255,255,255,0.15);
+  --gold: #f59e0b;
+  --gold-light: #fcd34d;
+  --purple: #a855f7;
+  --blue: #3b82f6;
+  --text-primary: #f0f0f8;
+  --text-secondary: #8888aa;
+  --text-dim: #4a4a6a;
+}
+
+body {
+  background: var(--bg-void);
+  color: var(--text-primary);
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 16px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-deep); }
+::-webkit-scrollbar-thumb { background: var(--text-dim); border-radius: 2px; }
